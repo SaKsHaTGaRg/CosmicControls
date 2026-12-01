@@ -1,0 +1,282 @@
+
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Controls Company Inc. | Industrial Automation & Controls</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#1B2A4A',
+                        brandRed: '#D11A2A',
+                        slateGray: '#4A5568',
+                        lightBg: '#F8F9FA'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slateGray font-sans antialiased selection:bg-brandRed selection:text-white">
+
+<!-- Top Tagline Bar -->
+<div class="bg-navy text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+        <p class="font-medium tracking-wide text-center sm:text-left">
+            A complete solution for custom panel building and designer
+        </p>
+        <div class="flex items-center gap-2 text-slate-200">
+            <i class="fa-solid fa-location-dot text-brandRed"></i>
+            <span>45A Railroad Street, Brampton</span>
+        </div>
+    </div>
+</div>
+
+<!-- Main Navigation Header -->
+<header class="sticky top-0 z-50 bg-white shadow-sm border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+        <a href="#home" class="flex items-center gap-3">
+            <img src="logo.jpeg" alt="Cosmic Controls Company Inc. Logo" class="h-16 sm:h-20 w-auto object-contain">
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide">
+            <a href="#home" class="text-navy hover:text-brandRed transition-colors py-2 border-b-2 border-transparent hover:border-brandRed">HOME</a>
+            <a href="#about" class="text-navy hover:text-brandRed transition-colors py-2 border-b-2 border-transparent hover:border-brandRed">ABOUT US</a>
+            <a href="#what-we-do" class="text-navy hover:text-brandRed transition-colors py-2 border-b-2 border-transparent hover:border-brandRed">WHAT WE DO</a>
+            <a href="#projects" class="text-navy hover:text-brandRed transition-colors py-2 border-b-2 border-transparent hover:border-brandRed">PROJECTS</a>
+            <a href="#contact" class="bg-brandRed text-white px-5 py-2.5 rounded shadow-sm hover:bg-red-700 transition-all font-semibold">CONTACT US</a>
+        </nav>
+
+        <button id="mobile-menu-btn" class="md:hidden text-navy text-2xl focus:outline-none">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 space-y-3">
+        <a href="#home" class="block text-navy font-medium py-2 border-b border-gray-100">HOME</a>
+        <a href="#about" class="block text-navy font-medium py-2 border-b border-gray-100">ABOUT US</a>
+        <a href="#what-we-do" class="block text-navy font-medium py-2 border-b border-gray-100">WHAT WE DO</a>
+        <a href="#projects" class="block text-navy font-medium py-2 border-b border-gray-100">PROJECTS</a>
+        <a href="#contact" class="block text-brandRed font-semibold py-2">CONTACT US</a>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="py-12 md:py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-navy mb-4 tracking-tight">
+                Industrial Automation & Control Solutions
+            </h1>
+            <p class="text-lg text-slateGray leading-relaxed">
+                Cosmic Controls provides turnkey solutions with value-added services, from design to custom control panel building.
+            </p>
+        </div>
+
+        <!-- Featured Hero Banner Photo -->
+        <div class="relative rounded-xl overflow-hidden shadow-xl border border-gray-200 bg-navy group mb-12">
+            <img src="WhatsApp Image 2026-11-17 at 10.08.48 PM.jpeg" alt="Industrial Control Panel Hardware" class="w-full h-80 sm:h-[420px] object-cover opacity-90 group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex items-end p-6 sm:p-10">
+                <div class="text-white max-w-2xl">
+                    <span class="bg-brandRed text-white text-xs font-bold px-3 py-1 rounded uppercase tracking-wider mb-3 inline-block">Turnkey Engineering</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold">Precision Electrical Control Panels & Components</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technical Capabilities Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-lightBg p-6 rounded-lg border border-gray-200">
+                <div class="h-40 mb-4 overflow-hidden rounded">
+                    <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (1).jpeg" alt="PLC Systems" class="w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-navy mb-2">PLC & Control Systems</h3>
+                <p class="text-sm text-slateGray leading-relaxed">Specialized technical support for advanced PLC systems, network configuration, and automation logic.</p>
+            </div>
+
+            <div class="bg-lightBg p-6 rounded-lg border border-gray-200">
+                <div class="h-40 mb-4 overflow-hidden rounded">
+                    <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (5).jpeg" alt="Variable Frequency Drives" class="w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-navy mb-2">Variable Frequency Drives</h3>
+                <p class="text-sm text-slateGray leading-relaxed">High-performance AC/DC motor drives, servo control, and precise motor speed regulation.</p>
+            </div>
+
+            <div class="bg-lightBg p-6 rounded-lg border border-gray-200">
+                <div class="h-40 mb-4 overflow-hidden rounded">
+                    <img src="WhatsApp Image 2026-11-17 at 10.15.13 PM.jpeg" alt="Machine Safety" class="w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-navy mb-2">Machine Safety & Sensors</h3>
+                <p class="text-sm text-slateGray leading-relaxed">Robust sensor applications, machine safety systems, vision systems, and electrical distribution.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="py-16 bg-lightBg border-t border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-brandRed font-semibold tracking-wider uppercase text-sm">About Cosmic Controls</span>
+                <h2 class="text-3xl font-bold text-navy mt-2 mb-6">Proudly Canadian & Centrally Located in the GTA</h2>
+                <p class="text-slateGray leading-relaxed mb-4">
+                    Cosmic Controls Company Inc., is proudly a Canadian company that prides itself on providing excellent services to its customers. We provide panel building services and solutions to our customers from control panel design to building.
+                </p>
+
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.56 PM (1).jpeg" alt="Plant floor" class="rounded-lg shadow-md h-48 w-full object-cover">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (2).jpeg" alt="Automation systems" class="rounded-lg shadow-md h-48 w-full object-cover mt-6">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What We Do Section -->
+<section id="what-we-do" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-brandRed font-semibold tracking-wider uppercase text-sm">Capabilities & Services</span>
+            <h2 class="text-3xl font-bold text-navy mt-2 mb-4">What We Do</h2>
+            <p class="text-slateGray">Complete panel design, custom panel building, programming, and on-site installation supported by experienced engineers and technicians.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="rounded-lg overflow-hidden shadow border border-gray-200 bg-lightBg">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM.jpeg" alt="Custom panel design and automation" class="w-full h-48 object-cover">
+                <div class="p-4 bg-white">
+                    <h4 class="font-bold text-navy text-sm mb-1">Panel Design & Engineering</h4>
+                    <p class="text-xs text-slateGray">Custom control panel layouts, schematics, and electrical engineering.</p>
+                </div>
+            </div>
+            <div class="rounded-lg overflow-hidden shadow border border-gray-200 bg-lightBg">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (6).jpeg" alt="Custom panel building" class="w-full h-48 object-cover">
+                <div class="p-4 bg-white">
+                    <h4 class="font-bold text-navy text-sm mb-1">Custom Panel Building</h4>
+                    <p class="text-xs text-slateGray">Precision assembly and wiring built to project specifications.</p>
+                </div>
+            </div>
+            <div class="rounded-lg overflow-hidden shadow border border-gray-200 bg-lightBg">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (7).jpeg" alt="Controls programming and configuration" class="w-full h-48 object-cover">
+                <div class="p-4 bg-white">
+                    <h4 class="font-bold text-navy text-sm mb-1">Programming & Controls</h4>
+                    <p class="text-xs text-slateGray">Experienced engineers handling PLC programming and system setup.</p>
+                </div>
+            </div>
+            <div class="rounded-lg overflow-hidden shadow border border-gray-200 bg-lightBg">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.55 PM (3).jpeg" alt="On-site installation and commissioning" class="w-full h-48 object-cover">
+                <div class="p-4 bg-white">
+                    <h4 class="font-bold text-navy text-sm mb-1">On-Site Installation</h4>
+                    <p class="text-xs text-slateGray">Field technicians providing reliable installation and commissioning.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-16 bg-lightBg border-t border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-brandRed font-semibold tracking-wider uppercase text-sm">Our Latest / Sample Works</span>
+            <h2 class="text-3xl font-bold text-navy mt-2 mb-4">Projects</h2>
+            <p class="text-slateGray">Sample layouts, CAD assemblies, and completed control panel builds engineered by our team.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200">
+                <img src="WhatsApp Image 2026-11-17 at 10.18.05 PM (1).jpeg" alt="480 VAC and 24 VDC Control Panel Layout Schematic" class="w-full h-64 object-contain bg-gray-50 p-2 border-b border-gray-100">
+                <div class="p-5">
+                    <h3 class="font-bold text-navy text-base mb-1">480 VAC / 24 VDC Control Panel Layout</h3>
+                    <p class="text-sm text-slateGray">Detailed internal sub-panel arrangement, wireway routing, and component spacing drawing.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200">
+                <img src="WhatsApp Image 2026-11-17 at 10.18.05 PM.jpeg" alt="Drive Panel Component and Display Panel Layout" class="w-full h-64 object-contain bg-gray-50 p-2 border-b border-gray-100">
+                <div class="p-5">
+                    <h3 class="font-bold text-navy text-base mb-1">Drive & Display Panel Component Layout</h3>
+                    <p class="text-sm text-slateGray">Multi-drive enclosure layout, operator display interface, and gland plate specifications.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200">
+                <img src="WhatsApp Image 2026-11-17 at 10.20.08 PM.jpeg" alt="3D Control Panel Wiring and DIN-Rail Assembly" class="w-full h-64 object-contain bg-gray-50 p-2 border-b border-gray-100">
+                <div class="p-5">
+                    <h3 class="font-bold text-navy text-base mb-1">3D Control Panel Assembly & Wiring</h3>
+                    <p class="text-sm text-slateGray">3D CAD engineering model detailing DIN-rail breakers, contactors, and wire routing.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200">
+                <img src="WhatsApp Image 2026-11-09 at 9.13.56 PM (3).jpeg" alt="Completed Stainless-Steel Control Panel Build" class="w-full h-64 object-cover border-b border-gray-100">
+                <div class="p-5">
+                    <h3 class="font-bold text-navy text-base mb-1">Completed Custom Control Panel Build</h3>
+                    <p class="text-sm text-slateGray">Finished enclosure assembly with clean wiring, transformers, fuses, and motor starters.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Us Section -->
+<section id="contact" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-brandRed font-semibold tracking-wider uppercase text-sm">Get in Touch</span>
+        <h2 class="text-3xl font-bold text-navy mt-2 mb-4">Contact Cosmic Controls Company Inc.</h2>
+        <p class="text-slateGray leading-relaxed max-w-2xl mx-auto mb-12">
+            For inquiries regarding custom panel design, panel building, programming, or installation, reach out to our team below.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+            <div class="bg-lightBg p-8 rounded-lg border border-gray-200 text-center shadow-sm">
+                <div class="w-14 h-14 bg-navy text-brandRed rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <h4 class="font-bold text-navy text-lg mb-2">Email</h4>
+                <a href="mailto:info@cosmiccontrols.ca" class="text-slateGray hover:text-brandRed font-medium transition-colors">info@cosmiccontrols.ca</a>
+            </div>
+
+            <div class="bg-lightBg p-8 rounded-lg border border-gray-200 text-center shadow-sm">
+                <div class="w-14 h-14 bg-navy text-brandRed rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <h4 class="font-bold text-navy text-lg mb-2">Location</h4>
+                <p class="text-slateGray font-medium text-sm">45A Railroad Street,<br>Brampton</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-navy text-white py-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-slate-300">
+        <p>&copy; 2026 Cosmic Controls Company Inc. All rights reserved.</p>
+        <p>A complete solution for custom panel building and designer</p>
+    </div>
+</footer>
+
+<!-- JavaScript for Mobile Menu -->
+<script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+    });
+
+    menu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.add('hidden');
+        });
+    });
+</script>
+</body>
+</html>
